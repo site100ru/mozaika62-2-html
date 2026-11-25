@@ -1,0 +1,947 @@
+/*** FONTS ***/
+@font-face {
+	font-family: HelveticaNeueCyr-Light;
+	src: url(../fonts/HelveticaNeueCyr/HelveticaNeueCyr-Light.ttf);
+}
+
+@font-face {
+	font-family: HelveticaNeueCyr-Roman;
+	src: url(../fonts/HelveticaNeueCyr/HelveticaNeueCyr-Roman.ttf);
+}
+
+/*** GENERAL ***/
+:root {
+	--corporate-color-1: #00a3d3;
+	--corporate-color-hover-1: #0092bd;
+	--corporate-color-active-1: #007395;
+	--corporate-color-2: #2292bb;
+	--dark-color: #323232;
+	--light-color: #e1e1e1;
+}
+
+html {
+	margin-top: 0 !important;
+}
+
+h1 {
+	font-family: HelveticaNeueBlackCondensed;
+	color: white;
+	font-size: 48px;
+	text-transform: uppercase;
+	margin-top: 0;
+	margin-bottom: 25px;
+	line-height: 50px;
+}
+
+@media (max-width: 575.98px) {
+	h1 {
+		font-size: 28px;
+	}
+}
+
+h2 {
+	font-family: HelveticaNeueBoldCondensed;
+	color: var(--dark-color);
+	font-size: 30px;
+	margin-bottom: 0.5rem;
+	font-weight: 500;
+	line-height: 1;
+}
+
+h3 {
+	font-family: HelveticaNeueBoldCondensed;
+	font-size: 20px;
+	color: var(--dark-color);
+}
+
+p {
+	font-family: Gilroy-Regular;
+	color: #323232;
+	font-size: 20px;
+}
+
+a {
+	color: var(--corporate-color-1);
+}
+
+a:hover {
+	color: var(--corporate-color-hover-1);
+}
+
+.quiz-section h3 {
+	font-size: 20px;
+}
+
+.ico-button {
+	opacity: 100%;
+	transition: 0.25s;
+	text-decoration: none;
+}
+
+.ico-button:hover {
+	opacity: 75%;
+}
+
+/*** CHECKBOX ***/
+.form-check-input:checked {
+	background-color: var(--corporate-color-1);
+	border-color: var(--corporate-color-1);
+}
+
+.form-check-input:focus {
+	border-color: var(--corporate-color-1);
+	box-shadow: 0 0 0 0.25rem rgba(255, 81, 71, 0.25);
+}
+
+@media (max-width: 991.98px) {
+	.form-check {
+		width: 47.5%;
+		margin-right: 0;
+		line-height: 18px;
+	}
+}
+
+/*** CAROUSEL ***/
+.carousel-item {
+	position: relative;
+	cursor: pointer;
+	transition: transform 0.6s ease-in-out;
+	padding-right: 0 !important;
+	background-color: rgba(0, 0, 0, 0.8);
+}
+
+.carousel-item.active {
+	cursor: default;
+}
+
+.carousel-control-prev-icon {
+	width: 28px;
+	height: 28px;
+	background: url(../img/ico/left-arrow.svg);
+}
+
+.carousel-control-next-icon {
+	width: 28px;
+	height: 28px;
+	background: url(../img/ico/right-arrow.svg);
+}
+
+/*** BUTTONS ***/
+.btn-lg {
+	line-height: 2;
+}
+
+.btn-corporate-color-1 {
+	color: #ffffff;
+	background-color: var(--corporate-color-1);
+	border-color: var(--corporate-color-1);
+	font-family: HelveticaNeueBoldCondensed;
+	font-size: 16px;
+}
+
+.btn-corporate-color-1:hover {
+	color: #ffffff;
+	background-color: var(--corporate-color-hover-1);
+	border-color: var(--corporate-color-hover-1);
+}
+
+.btn-corporate-color-1:active {
+	color: #ffffff !important;
+	background-color: var(--corporate-color-active-1) !important;
+	border-color: var(--corporate-color-active-1) !important;
+}
+
+.btn-corporate-color-1:focus {
+	box-shadow: 0 0 1px 3px rgba(0, 163, 211, 0.5);
+}
+
+/* Corporate color outline 1 */
+.btn-corporate-color-outline-1 {
+	color: #25674a;
+	background-color: none;
+	border-color: #25674a;
+	border-radius: 20px;
+	font-size: 16px;
+}
+
+.btn-corporate-color-outline-1:hover {
+	color: #fff;
+	background-color: #25674a;
+	border-color: #25674a;
+	opacity: 0.9;
+	box-shadow: 0 0 12px 3px white;
+}
+
+.btn-corporate-color-outline-1:active {
+	color: #fff;
+	background-color: #25674a;
+	border-color: #25674a;
+	opacity: 0.8;
+	box-shadow: 0 0 12px 3px white;
+}
+
+.btn-corporate-color-outline-1:focus {
+	box-shadow: 0 0 1px 3px rgba(255, 82, 0, 0.5);
+}
+
+/*** FOOTER ***/
+footer {
+	border-top: 1px solid #969696;
+	text-align: center;
+	color: #f5f5f5;
+	padding-top: 15px;
+	padding-bottom: 15px;
+}
+
+#background-msg {
+	background: black;
+	z-index: 9999;
+	position: fixed;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	opacity: 0.9;
+	cursor: pointer;
+}
+
+#message {
+	z-index: 9999;
+	max-width: 450px;
+	position: fixed;
+	top: 45%;
+	left: 0;
+	right: 0;
+	text-align: center;
+	font-size: 130%;
+	color: white;
+	margin: auto;
+}
+
+/*** CALLBACK BUTTON ***/
+
+.callback-button {
+	width: 70px;
+	height: 70px;
+	background: var(--corporate-color-1);
+	border-radius: 50%;
+	animation: waves linear 2s infinite;
+	-webkit-animation: waves linear 2s infinite;
+	transition: 0.25s;
+	cursor: pointer;
+	padding-top: 15px;
+	padding-left: 15px;
+	position: relative;
+	top: 0;
+	left: 0;
+	z-index: 999;
+}
+
+@keyframes waves {
+	0% {
+		box-shadow:
+			0 0 0 0 rgba(0, 163, 211, 0.3),
+			0 0 0 0 rgba(0, 163, 211, 0.3),
+			0 0 8px 0 rgba(0, 0, 0, 0.5);
+	}
+
+	50% {
+		box-shadow:
+			0 0 0 0 rgba(0, 163, 211, 0.15),
+			0 0 0 15px rgba(0, 163, 211, 0.15),
+			0 0 8px 0 rgba(0, 0, 0, 0.5);
+	}
+
+	100% {
+		box-shadow:
+			0 0 0 20px rgba(0, 163, 211, 0),
+			0 0 0 30px rgba(0, 163, 211, 0),
+			0 0 8px 0 rgba(0, 0, 0, 0.5);
+	}
+}
+
+.callback-button:hover {
+	background: var(--corporate-color-hover-1);
+}
+
+.callback-button-ico {
+	width: 40px;
+	height: 40px;
+	filter: invert();
+	animation: change linear 16s infinite;
+	-webkit-animation: change linear 16s infinite;
+	-webkit-transition: transform 1s ease-in-out;
+	transition: transform 1s ease-in-out;
+	-webkit-transform: rotate(0deg);
+	transform: rotate(0deg);
+	-webkit-background-size: cover;
+	-moz-background-size: cover;
+	-o-background-size: cover;
+	background-size: cover;
+}
+
+@keyframes change {
+	0% {
+		background-image: url(../img/ico/callback-button-ico.png);
+		background-position: center;
+		background-repeat: no-repeat;
+		-webkit-background-size: cover;
+		-moz-background-size: cover;
+		-o-background-size: cover;
+		background-size: cover;
+		-webkit-transform: rotate(0deg);
+		-ms-transform: rotate(0deg);
+		-o-transform: rotate(0deg);
+		transform: rotate(0deg);
+		opacity: 0;
+	}
+
+	1% {
+		background-image: url(../img/ico/callback-button-ico.png);
+		background-position: center;
+		background-repeat: no-repeat;
+		-webkit-background-size: cover;
+		-moz-background-size: cover;
+		-o-background-size: cover;
+		background-size: cover;
+		-webkit-transform: rotate(360deg);
+		-ms-transform: rotate(360deg);
+		-o-transform: rotate(360deg);
+		transform: rotate(360deg);
+		opacity: 1;
+	}
+
+	19% {
+		background-image: url(../img/ico/callback-button-ico.png);
+		background-position: center;
+		background-repeat: no-repeat;
+		-webkit-background-size: cover;
+		-moz-background-size: cover;
+		-o-background-size: cover;
+		background-size: cover;
+		-webkit-transform: rotate(360deg);
+		-ms-transform: rotate(360deg);
+		-o-transform: rotate(360deg);
+		transform: rotate(360deg);
+		opacity: 1;
+	}
+
+	20% {
+		background-image: url(../img/ico/callback-button-ico.png);
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+		-moz-background-size: cover;
+		-webkit-background-size: cover;
+		-o-background-size: cover;
+		transform: rotate(0deg);
+		-webkit-transform: rotate(0deg);
+		-ms-transform: rotate(0deg);
+		opacity: 0;
+	}
+
+	21% {
+		background-image: url(../img/ico/callback-phone-ico.png);
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+		-moz-background-size: cover;
+		-webkit-background-size: cover;
+		-o-background-size: cover;
+		transform: rotate(0deg);
+		-webkit-transform: rotate(0deg);
+		-ms-transform: rotate(0deg);
+		opacity: 0;
+	}
+
+	22% {
+		background-image: url(../img/ico/callback-phone-ico.png);
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+		-moz-background-size: cover;
+		-webkit-background-size: cover;
+		-o-background-size: cover;
+		transform: rotate(360deg);
+		-webkit-transform: rotate(360deg);
+		-ms-transform: rotate(360deg);
+		opacity: 1;
+	}
+
+	39% {
+		background-image: url(../img/ico/callback-phone-ico.png);
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+		-moz-background-size: cover;
+		-webkit-background-size: cover;
+		-o-background-size: cover;
+		opacity: 1;
+		transform: rotate(360deg);
+		-webkit-transform: rotate(360deg);
+		-ms-transform: rotate(360deg);
+	}
+
+	40% {
+		background-image: url(../img/ico/callback-phone-ico.png);
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+		-moz-background-size: cover;
+		-webkit-background-size: cover;
+		-o-background-size: cover;
+		transform: rotate(0deg);
+		-webkit-transform: rotate(0deg);
+		-ms-transform: rotate(0deg);
+		opacity: 0;
+	}
+
+	41% {
+		background-image: url(../img/ico/callback-whatsapp-ico.svg);
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+		-moz-background-size: cover;
+		-webkit-background-size: cover;
+		-o-background-size: cover;
+		transform: rotate(0deg);
+		opacity: 0;
+	}
+
+	42% {
+		background-image: url(../img/ico/callback-whatsapp-ico.svg);
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+		-moz-background-size: cover;
+		-webkit-background-size: cover;
+		-o-background-size: cover;
+		opacity: 1;
+		transform: rotate(360deg);
+	}
+
+	59% {
+		background-image: url(../img/ico/callback-whatsapp-ico.svg);
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+		-moz-background-size: cover;
+		-webkit-background-size: cover;
+		-o-background-size: cover;
+		opacity: 1;
+		transform: rotate(360deg);
+	}
+
+	60% {
+		background-image: url(../img/ico/callback-whatsapp-ico.svg);
+		background-position: center;
+		background-repeat: no-repeat;
+		-webkit-background-size: cover;
+		-moz-background-size: cover;
+		-o-background-size: cover;
+		background-size: cover;
+		-webkit-transform: rotate(0deg);
+		transform: rotate(0deg);
+		opacity: 0;
+	}
+
+	61% {
+		background-image: url(../img/ico/callback-telegram-ico.svg);
+		background-position: center;
+		background-repeat: no-repeat;
+		-moz-background-size: cover;
+		-webkit-background-size: cover;
+		-o-background-size: cover;
+		background-size: cover;
+		-webkit-transform: rotate(0deg);
+		transform: rotate(0deg);
+		opacity: 0;
+	}
+
+	62% {
+		background-image: url(../img/ico/callback-telegram-ico.svg);
+		background-position: center;
+		background-repeat: no-repeat;
+		-moz-background-size: cover;
+		-webkit-background-size: cover;
+		-o-background-size: cover;
+		background-size: cover;
+		-webkit-transform: rotate(360deg);
+		transform: rotate(360deg);
+		opacity: 1;
+	}
+
+	79% {
+		background-image: url(../img/ico/callback-telegram-ico.svg);
+		background-position: center;
+		background-repeat: no-repeat;
+		-webkit-background-size: cover;
+		-moz-background-size: cover;
+		-o-background-size: cover;
+		background-size: cover;
+		-webkit-transform: rotate(360deg);
+		transform: rotate(360deg);
+		opacity: 1;
+	}
+
+	80% {
+		background-image: url(../img/ico/callback-telegram-ico.svg);
+		background-position: center;
+		background-repeat: no-repeat;
+		-webkit-background-size: cover;
+		-moz-background-size: cover;
+		-o-background-size: cover;
+		background-size: cover;
+		-webkit-transform: rotate(0deg);
+		transform: rotate(0deg);
+		opacity: 0;
+	}
+
+	81% {
+		background-image: url(../img/ico/callback-max-ico.png);
+		background-position: center;
+		background-repeat: no-repeat;
+		-moz-background-size: cover;
+		-webkit-background-size: cover;
+		-o-background-size: cover;
+		background-size: cover;
+		-webkit-transform: rotate(0deg);
+		transform: rotate(0deg);
+		opacity: 0;
+	}
+
+	82% {
+		background-image: url(../img/ico/callback-max-ico.png);
+		background-position: center;
+		background-repeat: no-repeat;
+		-moz-background-size: cover;
+		-webkit-background-size: cover;
+		-o-background-size: cover;
+		background-size: cover;
+		-webkit-transform: rotate(360deg);
+		transform: rotate(360deg);
+		opacity: 1;
+	}
+
+	99% {
+		background-image: url(../img/ico/callback-max-ico.png);
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+		-moz-background-size: cover;
+		-webkit-background-size: cover;
+		-o-background-size: cover;
+		opacity: 1;
+		transform: rotate(360deg);
+	}
+
+	100% {
+		background-image: url(../img/ico/callback-max-ico.png);
+		background-position: center;
+		background-repeat: no-repeat;
+		-webkit-background-size: cover;
+		-moz-background-size: cover;
+		-o-background-size: cover;
+		background-size: cover;
+		-webkit-transform: rotate(0deg);
+		transform: rotate(0deg);
+		opacity: 0;
+	}
+}
+
+@keyframes change2 {
+	0% {
+		background-image: url(../img/ico/callback-button-close.png);
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+		-moz-background-size: cover;
+		-webkit-background-size: cover;
+		-o-background-size: cover;
+		transform: rotate(0deg);
+		opacity: 0;
+	}
+
+	50% {
+		background-image: url(../img/ico/callback-button-close.png);
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+		-moz-background-size: cover;
+		-webkit-background-size: cover;
+		-o-background-size: cover;
+		transform: rotate(180deg);
+		opacity: 1;
+	}
+}
+
+.callback-form-button {
+	width: 50px;
+	height: 50px;
+	background: var(--corporate-color-1);
+	border-radius: 50%;
+	cursor: pointer;
+	padding-top: 10px;
+	padding-left: 10px;
+	position: absolute;
+	left: 10px;
+	top: 10px;
+	z-index: 1;
+	transition: 0.25s;
+}
+
+.callback-form-button:hover {
+	background: var(--corporate-color-hover-1);
+}
+
+.callback-form-button-ico {
+	width: 30px;
+	height: 30px;
+	filter: invert();
+	background: url(../img/ico/callback-phone-button-ico.svg) center no-repeat;
+	background-size: contain;
+	-moz-background-size: contain;
+	-webkit-background-size: contain;
+	-o-background-size: contain;
+}
+
+.callback-phone-button {
+	width: 50px;
+	height: 50px;
+	background: var(--corporate-color-1);
+	border-radius: 50%;
+	cursor: pointer;
+	padding-top: 10px;
+	padding-left: 10px;
+	position: absolute;
+	left: 10px;
+	top: 10px;
+	z-index: 1;
+	transition: 0.25s;
+}
+
+.callback-phone-button:hover {
+	background: var(--corporate-color-hover-1);
+}
+
+.callback-phone-button-ico {
+	width: 30px;
+	height: 30px;
+	filter: invert();
+	background: url(../img/ico/callback-phone-ico.svg) center no-repeat;
+	background-size: contain;
+	-moz-background-size: contain;
+	-webkit-background-size: contain;
+	-o-background-size: contain;
+}
+
+.callback-whatsapp-button {
+	width: 50px;
+	height: 50px;
+	background: var(--corporate-color-1);
+	border-radius: 50%;
+	cursor: pointer;
+	padding-top: 10px;
+	padding-left: 10px;
+	position: absolute;
+	left: 10px;
+	top: 10px;
+	z-index: 1;
+	transition: 0.25s;
+}
+
+.callback-whatsapp-button:hover {
+	background: var(--corporate-color-hover-1);
+}
+
+.callback-whatsapp-button-ico {
+	width: 30px;
+	height: 30px;
+	filter: invert();
+	background: url(../img/ico/callback-whatsapp-ico.svg) center no-repeat;
+	background-size: contain;
+	-moz-background-size: contain;
+	-webkit-background-size: contain;
+	-o-background-size: contain;
+}
+
+.callback-telegram-button {
+	width: 50px;
+	height: 50px;
+	background: var(--corporate-color-1);
+	border-radius: 50%;
+	cursor: pointer;
+	padding-top: 10px;
+	padding-left: 10px;
+	position: absolute;
+	left: 10px;
+	top: 10px;
+	z-index: 1;
+	transition: 0.25s;
+}
+
+.callback-telegram-button:hover {
+	background: var(--corporate-color-hover-1);
+}
+
+.callback-telegram-button-ico {
+	width: 30px;
+	height: 30px;
+	filter: invert();
+	background: url(../img/ico/callback-telegram-ico.svg) center no-repeat;
+	background-size: contain;
+	-moz-background-size: contain;
+	-webkit-background-size: contain;
+	-o-background-size: contain;
+}
+
+.callback-max-button {
+	width: 50px;
+	height: 50px;
+	background: var(--corporate-color-1);
+	border-radius: 50%;
+	cursor: pointer;
+	padding-top: 10px;
+	padding-left: 10px;
+	position: absolute;
+	left: 10px;
+	top: 10px;
+	z-index: 1;
+	transition: 0.25s;
+}
+
+.callback-max-button:hover {
+	background: var(--corporate-color-hover-1);
+}
+
+.callback-max-button-ico {
+	width: 30px;
+	height: 30px;
+	filter: invert();
+	background: url(../img/ico/callback-max-ico.png) center no-repeat;
+	background-size: contain;
+	-moz-background-size: contain;
+	-webkit-background-size: contain;
+	-o-background-size: contain;
+}
+
+/* sm (less than 576px) */
+
+@media (max-width: 575.98px) {
+	.carousel-item {
+		height: auto;
+	}
+}
+
+/*** CALLBACK BUTTON ***/
+.callback-button-wrapper {
+	position: fixed;
+	bottom: 100px;
+	right: 25px;
+	z-index: 999;
+}
+
+.popup-overlay {
+	position: fixed;
+	top: 154px;
+	right: 0;
+	width: 350px;
+	height: 580px;
+	z-index: 999;
+	display: none;
+}
+
+@media (max-width: 992px) {
+	.popup-overlay {
+		top: 110px;
+		left: 0;
+		left: 50%;
+		transform: translateX(-50%);
+	}
+}
+
+@media (max-width: 360px) {
+	.popup-overlay {
+		width: 300px;
+	}
+}
+
+.popup-overlay.active {
+	display: block;
+}
+
+.popup {
+	position: relative;
+	width: 100%;
+	height: 100%;
+	background: #1a1a1a;
+	border: 4px solid var(--corporate-color-1);
+	padding: 80px 20px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-between;
+	overflow: visible;
+	animation: popupIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes popupIn {
+	from {
+		opacity: 0;
+	}
+
+	to {
+		opacity: 1;
+	}
+}
+
+.popup-bg {
+	position: absolute;
+	inset: 0;
+	background: url("../img/popup.jpg") center/cover no-repeat;
+	opacity: 0.15;
+	z-index: 0;
+}
+
+.popup-close {
+	position: absolute;
+	top: 20px;
+	right: 20px;
+	width: 38px;
+	height: 38px;
+	padding: 9px;
+	background: #fff;
+	border: none;
+	cursor: pointer;
+	z-index: 3;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	transition: opacity 0.25s;
+}
+
+.popup-close:hover {
+	opacity: 0.8;
+}
+
+.popup-close img {
+	width: 20px;
+	height: 20px;
+}
+
+.popup-content {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-between;
+	height: 100%;
+	width: 100%;
+	text-align: center;
+	gap: 50px;
+	max-width: 200px;
+}
+
+.popup-description {
+	font-family: HelveticaNeueCyr-Roman, sans-serif;
+	font-size: 20px;
+	text-align: center;
+	line-height: 1.4;
+	color: #fff;
+}
+
+.popup-description strong {
+	font-family: HelveticaNeueCyr-Bold, sans-serif;
+}
+
+.popup-buttons {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 14px;
+}
+
+.popup-btn-main {
+	width: 100%;
+	line-height: normal;
+	padding: 12px;
+	border-radius: 5px;
+	text-decoration: none;
+}
+
+.popup-btn-dismiss {
+	background: none;
+	border: none;
+	cursor: pointer;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+	font-family: HelveticaNeueCyr-Light, sans-serif;
+	font-size: 14px;
+	color: #fff;
+	transition: opacity 0.3s ease;
+}
+
+.popup-btn-dismiss:hover {
+	opacity: 0.8;
+	color: #fff;
+}
+
+/*** ARCHIVE PRODUCT SECTION ***/
+
+h6 {
+	font-family: HelveticaNeueCyr-Bold;
+	color: #4b4b4b;
+	font-size: 14px;
+	margin-bottom: 5px;
+	display: block;
+	text-transform: uppercase;
+}
+
+.form-check-label {
+	font-family: HelveticaNeueCyr-Roman;
+	color: #323232;
+	font-size: 16px;
+	margin-bottom: 0;
+	text-decoration: none;
+}
+
+.form-check-label:hover {
+	color: var(--corporate-color-1);
+}
+
+/*** OTHER STYLES ***/
+
+.active {
+	color: var(--corporate-color-1);
+}
+
+h2 {
+	font-family: "HelveticaNeueBoldCondensed";
+	margin-bottom: 15px;
+}
+
+.carousel-item {
+	position: relative;
+	cursor: pointer;
+	transition: transform 0.6s ease-in-out;
+	padding-right: 0 !important;
+}
+
+strong {
+	font-weight: bold;
+	font-family: "Gilroy-Regular";
+}
+
+@media (max-width: 575px) {
+	.carousel-item {
+		height: auto;
+	}
+}
+
+@media (max-width: 360px) {
+	.carousel-inner {
+		width: 100%;
+	}
+}
