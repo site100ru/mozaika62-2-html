@@ -625,8 +625,9 @@ footer {
 }
 
 .callback-phone-button-ico {
-	width: 30px;
-	height: 30px;
+	width: 24px;
+	height: 24px;
+	margin: 3px 0 0 3px;
 	filter: invert();
 	background: url(../img/ico/callback-phone-ico.svg) center no-repeat;
 	background-size: contain;
