@@ -12,8 +12,10 @@ document.addEventListener("DOMContentLoaded", function () {
 		var slides = hero.querySelectorAll(".nd-hero__slide");
 		var dots = hero.querySelector(".nd-hero__dots");
 		var caption = hero.querySelector(".nd-hero__caption");
+		var controls = hero.querySelector(".nd-hero__arrow--prev").parentElement;
 		var current = 0;
 		var timer;
+		var paused = false;
 
 		// Создаём по точке на каждый слайд
 		slides.forEach(function (slide, i) {
@@ -26,20 +28,45 @@ document.addEventListener("DOMContentLoaded", function () {
 			dots.appendChild(dot);
 		});
 
-		// Показать слайд по номеру (по кругу), обновить точку и подпись, перезапустить таймер
-		var show = function (index) {
-			current = (index + slides.length) % slides.length;
-			slides.forEach(function (slide, i) {
-				slide.classList.toggle("is-active", i === current);
-				dots.children[i].classList.toggle("is-active", i === current);
-			});
-			caption.textContent = slides[current].dataset.title || "";
-			clearInterval(timer);
-			if (slides.length > 1) {
-				timer = setInterval(function () {
+		// Автопрокрутка: перезапуск отсчёта 6 секунд (после любого переключения — с нуля)
+		var restart = function () {
+			clearTimeout(timer);
+			if (slides.length > 1 && !paused) {
+				timer = setTimeout(function () {
 					show(current + 1);
 				}, 6000);
 			}
+		};
+
+		// Показать слайд по номеру (по кругу), обновить точку и подпись.
+		// Предыдущий слайд остаётся видимым под новым (is-prev), новый всегда проявляется с нуля —
+		// поэтому ручное переключение посреди смены кадра не даёт рывков.
+		var show = function (index) {
+			var next = (index + slides.length) % slides.length;
+
+			if (next !== current || !slides[next].classList.contains("is-active")) {
+				slides.forEach(function (slide, i) {
+					slide.classList.toggle("is-prev", i === current && i !== next);
+					if (i !== next) slide.classList.remove("is-active");
+				});
+
+				var slide = slides[next];
+				slide.classList.remove("is-active");
+				slide.style.transition = "none";
+				slide.style.opacity = "0";
+				void slide.offsetWidth; // зафиксировать прозрачность перед проявлением
+				slide.style.transition = "";
+				slide.style.opacity = "";
+				slide.classList.add("is-active");
+
+				current = next;
+				Array.prototype.forEach.call(dots.children, function (dot, i) {
+					dot.classList.toggle("is-active", i === current);
+				});
+				caption.textContent = slides[current].dataset.title || "";
+			}
+
+			restart();
 		};
 
 		// Стрелки «назад» / «вперёд»
@@ -50,7 +77,21 @@ document.addEventListener("DOMContentLoaded", function () {
 			show(current + 1);
 		});
 
-		show(0);
+		// Пока курсор на стрелках/точках — автопрокрутка на паузе, чтобы слайд не сменился под рукой
+		controls.addEventListener("mouseenter", function () {
+			paused = true;
+			clearTimeout(timer);
+		});
+		controls.addEventListener("mouseleave", function () {
+			paused = false;
+			restart();
+		});
+
+		// Начальное состояние: первый слайд уже активен в разметке
+		Array.prototype.forEach.call(dots.children, function (dot, i) {
+			dot.classList.toggle("is-active", i === 0);
+		});
+		restart();
 	}
 
 	// Мобильные слайдеры (работы, отзывы, шаги): стрелки прокручивают ленту на одну карточку

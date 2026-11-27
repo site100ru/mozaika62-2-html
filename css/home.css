@@ -173,9 +173,25 @@
 .nd-slider__arrow {
 	width: 40px;
 	height: 40px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0;
+	border: 0;
 	background: var(--nd-cream);
-	font-weight: 300;
-	font-size: 18px;
+	/* Символ ← → шрифтом садится ниже центра — рисуем стрелку из макета (SVG) */
+	font-size: 0;
+}
+
+.nd-slider__arrow::before {
+	content: "";
+	width: 13px;
+	height: 5px;
+	background: url(../img/home/ico-slider-arrow-left.svg) center / contain no-repeat;
+}
+
+.nd-slider__arrow--next::before {
+	background-image: url(../img/home/ico-slider-arrow-right.svg);
 }
 
 @media (max-width: 1399.98px) {
@@ -309,6 +325,19 @@
 	}
 }
 
+.nd-header__link {
+	padding: 0.25rem 0.5rem;
+	border-radius: 50rem;
+	transition: background-color 0.3s, color 0.3s;
+}
+
+.nd-header__link.nd-fade:hover,
+.nd-header__link.is-active {
+	opacity: 1;
+	background-color: #fff;
+	color: rgb(var(--bs-success-rgb)) !important;
+}
+
 @media (max-width: 1399.98px) {
 	.nd-header__link {
 		font-size: 14px;
@@ -345,15 +374,22 @@
 	background: #3b3b3b;
 }
 
+/* Смена слайдов: новый (is-active) проявляется поверх предыдущего (is-prev), остальные скрыты */
 .nd-hero__slide {
+	z-index: 0;
 	opacity: 0;
-	transition: opacity 0s 0.8s;
+	transition: opacity 0.8s;
+}
+
+.nd-hero__slide.is-prev {
+	z-index: 1;
+	opacity: 1;
+	transition: none;
 }
 
 .nd-hero__slide.is-active {
-	z-index: 1;
+	z-index: 2;
 	opacity: 1;
-	transition: opacity 0.8s;
 }
 
 .nd-hero__slide::after {
