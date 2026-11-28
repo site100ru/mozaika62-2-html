@@ -5,6 +5,11 @@
 
 	// Ждем загрузки DOM
 	document.addEventListener("DOMContentLoaded", function () {
+		// Квиз может начинаться сразу с ветки (страница Cucina: вопрос «Какой предмет мебели» пропущен,
+		// ветка задана в скрытом поле) — берём её оттуда, иначе «Назад» с финального шага не знает, куда вернуться
+		var presetBranch = document.getElementById("form-branch");
+		if (presetBranch && presetBranch.value) currentBranch = presetBranch.value;
+
 		// снять выбор радио кнопки
 		var allRadioGroups = {};
 
