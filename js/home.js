@@ -122,6 +122,9 @@ document.addEventListener("DOMContentLoaded", function () {
 	// Кнопки «Рассчитать стоимость» (.js-calc): на мобильном открывают квиз поверх страницы, на десктопе — плавно прокручивают к нему
 	var quiz = document.querySelector(".nd-quiz");
 
+	// На страницах без квиза (каталог) дальше делать нечего
+	if (!quiz) return;
+
 	document.querySelectorAll(".js-calc").forEach(function (link) {
 		link.addEventListener("click", function (event) {
 			event.preventDefault();

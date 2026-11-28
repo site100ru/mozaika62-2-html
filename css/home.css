@@ -1435,3 +1435,184 @@ body:has(.nd) .modal .form-control:focus {
 	outline: none;
 	box-shadow: none;
 }
+
+/* Модалка работы портфолио (Figma: Single portfolio desktop) */
+.nd-pf {
+	--bs-backdrop-opacity: 0.6;
+}
+
+.nd-pf__dialog {
+	max-width: 1296px;
+	padding-inline: 20px;
+}
+
+.nd-pf__content {
+	position: relative;
+	padding: 24px;
+	border: 0;
+	border-radius: 0;
+	background: #fff;
+}
+
+.nd-pf__close {
+	position: absolute;
+	right: 0;
+	bottom: calc(100% + 12px);
+	width: 32px;
+	height: 32px;
+	background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='M5 5l14 14M19 5L5 19'/%3E%3C/svg%3E") center / 24px no-repeat;
+	transition: opacity 0.3s;
+}
+
+.nd-pf__close:hover {
+	opacity: 0.7;
+}
+
+.nd-pf__slider,
+.nd-pf__slider .carousel-inner {
+	height: 100%;
+}
+
+.nd-pf__img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 766 / 650;
+	object-fit: cover;
+}
+
+.nd-pf__arrow {
+	position: absolute;
+	top: 50%;
+	z-index: 2;
+	width: 40px;
+	height: 40px;
+	margin-top: -20px;
+	border-radius: 50%;
+	background: rgba(255, 255, 255, 0.8) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23505050' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 6l-6 6 6 6'/%3E%3C/svg%3E") center / 20px no-repeat !important;
+	transition: background-color 0.3s;
+}
+
+.nd-pf__arrow:hover {
+	background-color: #fff !important;
+}
+
+.nd-pf__arrow--prev {
+	left: 16px;
+}
+
+.nd-pf__arrow--next {
+	right: 16px;
+	transform: scaleX(-1);
+}
+
+.nd-pf__info {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	font-size: 18px;
+	line-height: 1.25;
+	color: var(--nd-gray);
+}
+
+.nd .nd-pf__title {
+	margin-bottom: 22px;
+	font-size: 30px;
+	font-weight: 600;
+	line-height: 1.2;
+	letter-spacing: -0.01em;
+	color: var(--nd-dark);
+}
+
+.nd .nd-pf__list {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	margin-top: 14px;
+	padding-left: 26px;
+	color: var(--nd-dark);
+	line-height: 1.25;
+}
+
+.nd .nd-pf__price {
+	margin-top: 32px;
+	color: var(--nd-dark);
+}
+
+.nd-pf__price b {
+	font-size: 26px;
+	font-weight: 600;
+}
+
+.nd-pf__btn {
+	--bs-btn-padding-y: 16px;
+	--bs-btn-font-weight: 400;
+	--bs-btn-font-size: 16px;
+	margin-top: 30px;
+}
+
+@media (max-width: 991.98px) {
+	.nd-pf__dialog {
+		padding-inline: 12px;
+		margin-top: 64px;
+	}
+
+	.nd-pf__close {
+		width: 40px;
+		height: 40px;
+		border-radius: 50%;
+		background-color: var(--nd-dark);
+	}
+
+	.nd-pf__content {
+		padding: 12px 12px 24px;
+	}
+
+	.nd .nd-pf__title {
+		margin-bottom: 14px;
+		font-size: 22px;
+	}
+
+	.nd-pf__info {
+		font-size: 16px;
+	}
+
+	.nd .nd-pf__price {
+		margin-top: 20px;
+	}
+
+	.nd-pf__btn {
+		margin-top: 20px;
+	}
+
+	.nd-pf__btn {
+		width: 100%;
+		white-space: normal;
+	}
+}
+
+.nd-pf__btn::after {
+	display: none;
+}
+
+/* Квиз: поле «Прикрепить» — кнопка и поле одной высоты, текст по центру */
+.nd .quiz-section--new .custom-file-button {
+	flex-wrap: nowrap;
+	align-items: center;
+	gap: 12px;
+}
+
+.nd .quiz-section--new .custom-file-button label {
+	height: 44px;
+	margin: 0;
+	border-radius: 1000px !important;
+}
+
+.nd .quiz-section--new .custom-file-button .form-control {
+	height: 44px;
+	margin-left: 0 !important;
+	padding: 0 16px !important;
+	border-radius: 1000px !important;
+	background: var(--nd-input);
+	font-size: 16px;
+	line-height: 44px;
+}

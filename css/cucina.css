@@ -1,0 +1,427 @@
+/* ---------- Первый экран ---------- */
+.nd-hero--cucina .nd-hero__body {
+	padding: 365px 0 140px;
+}
+
+.nd-hero--cucina .nd-hero__lead {
+	margin-top: 32px !important;
+}
+
+.nd-hero--page .nd-hero__body {
+	justify-content: center;
+	padding: 113px 0 0;
+}
+
+/* затемнение фото как в макете: 20% / 40% / 20% */
+:is(.nd-hero--cucina, .nd-hero--page) .nd-hero__slide::after {
+	background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.2) 100%);
+}
+
+/* ---------- Видео салона ---------- */
+.nd-cvideo {
+	aspect-ratio: 1296 / 750;
+	background: #000;
+}
+
+.nd-cvideo__play {
+	background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23fff' fill-opacity='.75'/%3E%3Cpath d='M41 33l26 17-26 17z' fill='%23242424'/%3E%3C/svg%3E") center / 100px no-repeat;
+	transition: background-size 0.3s;
+}
+
+.nd-cvideo__play:hover {
+	background-size: 112px;
+}
+
+.nd-cvideo.is-playing .nd-cvideo__play {
+	display: none;
+}
+
+/* ---------- О фабрике: текст 526 + фото 636 (зазор 134), во второй строке наоборот ---------- */
+.nd-cabout__row {
+	display: grid;
+	grid-template-columns: 526fr 636fr;
+	column-gap: 10.3%;
+	align-items: center;
+}
+
+.nd-cabout__row--rev {
+	grid-template-columns: 636fr 526fr;
+	margin-top: 30px;
+}
+
+.nd-cabout__row > * {
+	min-width: 0;
+}
+
+.nd-cabout__text {
+	font-size: 18px;
+	line-height: 1.3;
+	color: var(--nd-dark);
+}
+
+.nd .nd-cabout__text h3 {
+	font-size: 20px;
+	font-weight: 500;
+	line-height: 1.2;
+	color: var(--nd-green);
+}
+
+.nd .nd-cabout__text :is(p + p, p + h3) {
+	margin-top: 23px;
+}
+
+.nd-cabout__img {
+	aspect-ratio: 636 / 424;
+}
+
+/* стрелки каруселей по макету: круг 40px, белый 60%, тёмный шеврон, 17px от края фото (база — .nd-pf__arrow в home.css) */
+.nd-cabout__slider .nd-pf__arrow {
+	background-color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.nd-cabout__slider .nd-pf__arrow:hover {
+	background-color: #fff !important;
+}
+
+.nd-cabout__slider .nd-pf__arrow--prev {
+	left: 17px;
+}
+
+.nd-cabout__slider .nd-pf__arrow--next {
+	right: 17px;
+}
+
+.nd-cabout__slider .carousel-item {
+	cursor: pointer;
+}
+
+.nd-cabout__slider .carousel-item::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: url(../img/ico/magnifying-glass-green.svg) center no-repeat;
+	opacity: 0;
+	transition: opacity 0.35s;
+	pointer-events: none;
+}
+
+.nd-cabout__slider .carousel-item:hover::after {
+	opacity: 1;
+}
+
+/* ---------- Акции ---------- */
+.nd-cpromo__img {
+	aspect-ratio: 636 / 424;
+}
+
+.nd-cpromo__caption {
+	gap: 10px;
+	padding: 10px 20px;
+	background: var(--nd-cream);
+	color: var(--nd-dark);
+	letter-spacing: -0.02em;
+}
+
+.nd-cpromo__big {
+	font-size: 30px;
+}
+
+.nd-cpromo__small {
+	font-size: 22px;
+	line-height: 1.1;
+}
+
+.nd-cpromo__note {
+	margin-top: 26px;
+	font-size: 14px;
+	line-height: 1.3;
+	color: #5c5c5c;
+}
+
+/* ---------- Карточки моделей (архив): полоса справа раскрывается при наведении, как на kuhni-cucina.ru/catalog/ ---------- */
+.nd-models__wrap {
+	padding-inline: 12px;
+}
+
+.nd-model {
+	height: 800px;
+	container-type: inline-size;
+}
+
+.nd-model__img {
+	transition: transform 0.6s;
+}
+
+.nd-model__panel {
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	width: 80px;
+	background: rgba(255, 255, 255, 0.8);
+	color: var(--nd-dark);
+	transition: width 0.3s ease-out;
+}
+
+.nd-model__title {
+	position: absolute;
+	right: 40px;
+	bottom: 20px;
+	display: flex;
+	align-items: baseline;
+	gap: 10px;
+	writing-mode: vertical-rl;
+	/* центр строки — по центру полосы 80px */
+	transform: translateX(50%) rotate(180deg);
+	white-space: nowrap;
+	letter-spacing: -0.02em;
+	line-height: 1;
+}
+
+.nd-model__name {
+	font-size: 30px;
+}
+
+.nd-model__style {
+	font-size: 22px;
+}
+
+.nd-model__desc {
+	position: absolute;
+	top: 0;
+	right: 80px;
+	bottom: 0;
+	/* ширина от карточки, а не от анимируемой панели — текст не переносится заново во время раскрытия */
+	width: calc(80cqw - 80px);
+	display: flex;
+	/* safe — длинный текст не уходит за верх карточки, а прокручивается */
+	align-items: safe flex-end;
+	overflow-y: auto;
+	scrollbar-width: thin;
+	padding: 20px 10px 20px 24px;
+	font-size: 16px;
+	line-height: 1.3;
+	opacity: 0;
+	transition: opacity 0.3s;
+}
+
+@media (hover: hover) and (min-width: 992px) {
+	.nd-model:hover .nd-model__panel {
+		width: 80%;
+	}
+
+	.nd-model:hover .nd-model__desc {
+		opacity: 1;
+		transition-delay: 0.15s;
+	}
+
+	.nd-model:hover .nd-model__img {
+		transform: scale(1.04);
+	}
+}
+
+/* ---------- Просмотр фото — как галерея на сайте: фон 85%, фото до 90vw × 75vh, полоски-индикаторы ---------- */
+.nd-lightbox .modal-content {
+	border: 0;
+	border-radius: 0;
+	background: rgba(0, 0, 0, 0.85);
+}
+
+.nd-lightbox .carousel {
+	height: 100vh;
+}
+
+.nd-lightbox :is(.carousel-item.active, .carousel-item-next, .carousel-item-prev) {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.nd-lightbox__img {
+	max-width: 90vw;
+	max-height: 75vh;
+}
+
+/* крестик как в макете модалки: тонкий белый, без рамки и фона */
+.nd-lightbox__close {
+	top: 25px;
+	right: 25px;
+	z-index: 3;
+	width: 32px;
+	height: 32px;
+	padding: 0;
+	border: 0;
+	background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='M5 5l14 14M19 5L5 19'/%3E%3C/svg%3E") center / 24px no-repeat;
+	transition: opacity 0.3s;
+}
+
+.nd-lightbox__close:hover {
+	opacity: 0.7;
+}
+
+.nd-lightbox__close:focus {
+	outline: none;
+}
+
+/* стрелки как в макете (круг 40px, база — .nd-pf__arrow в home.css); у <button> снимаем рамку браузера */
+.nd-lightbox button.nd-pf__arrow {
+	border: 0;
+	padding: 0;
+}
+
+/* полоски-индикаторы (в урезанном bootstrap.css темы их нет) */
+.nd-lightbox .carousel-indicators {
+	bottom: 30px;
+	z-index: 2;
+	gap: 6px;
+	margin: 0;
+	padding: 0;
+}
+
+.nd-lightbox .carousel-indicators button {
+	width: 30px;
+	height: 14px;
+	padding: 0;
+	border: 0;
+	border-block: 6px solid transparent;
+	background: rgba(255, 255, 255, 0.4) padding-box;
+	transition: background-color 0.3s;
+}
+
+.nd-lightbox .carousel-indicators button.active {
+	background-color: #fff;
+}
+
+/* ---------- Адаптив ---------- */
+@media (max-width: 1599.98px) {
+	.nd-model {
+		height: 640px;
+	}
+
+	/* карточки уже — полный текст из макета помещается только при раскрытии на всю ширину */
+	.nd-model__desc {
+		width: calc(100cqw - 80px);
+		padding: 16px 8px 16px 16px;
+		font-size: 14px;
+	}
+}
+
+@media (hover: hover) and (min-width: 992px) and (max-width: 1599.98px) {
+	.nd-model:hover .nd-model__panel {
+		width: 100%;
+	}
+}
+
+@media (max-width: 1399.98px) {
+	.nd-cpromo__note {
+		margin-top: 12px;
+	}
+}
+
+@media (max-width: 1199.98px) {
+	.nd-hero--cucina .nd-hero__body {
+		padding: 200px 0 120px;
+	}
+
+	.nd-hero--page .nd-hero__body {
+		min-height: 449px;
+		padding: 0;
+	}
+}
+
+@media (max-width: 991.98px) {
+	.nd-hero--cucina .nd-hero__body {
+		min-height: 449px;
+		padding: 150px 0 72px;
+	}
+
+	.nd-cvideo__play,
+	.nd-cvideo__play:hover {
+		background-size: 64px;
+	}
+
+	.nd-cabout__row,
+	.nd-cabout__row--rev {
+		grid-template-columns: 1fr;
+		row-gap: 20px;
+	}
+
+	.nd-cabout__row--rev {
+		margin-top: 40px;
+	}
+
+	.nd-cabout__row--rev .nd-cabout__media {
+		order: 2;
+	}
+
+	.nd-cabout__text {
+		font-size: 16px;
+	}
+
+	.nd .nd-cabout__text h3 {
+		font-size: 18px;
+	}
+
+	.nd .nd-cabout__text :is(p + p, p + h3) {
+		margin-top: 16px;
+	}
+
+	.nd-cpromo__caption {
+		position: static !important;
+		padding: 10px 12px;
+	}
+
+	.nd-cpromo__big {
+		font-size: 22px;
+	}
+
+	.nd-cpromo__small {
+		font-size: 16px;
+	}
+
+	.nd-cpromo__note {
+		margin-top: 6px;
+		font-size: 12px;
+	}
+
+	/* браузерный Inter чуть шире фигмовского — на 360 заголовок встаёт в 2 строки, как в макете */
+	.nd-models__wrap .nd-title {
+		font-size: 25px;
+	}
+
+	/* полоса и название в потоке; минимальные высоты карточек из макета 360 — вертикальное название целиком в полосе */
+	.nd-model {
+		display: flex !important;
+		justify-content: flex-end;
+		height: auto;
+		min-height: 325px;
+	}
+
+	.col-lg-3:nth-child(2) > .nd-model {
+		min-height: 371px;
+	}
+
+	.col-lg-3:nth-child(3) > .nd-model {
+		min-height: 377px;
+	}
+
+	.col-lg-3:nth-child(4) > .nd-model {
+		min-height: 418px;
+	}
+
+	.nd-model__panel {
+		position: relative;
+		justify-content: center;
+		align-items: flex-end;
+		padding: 20px 0;
+	}
+
+	.nd-model__title {
+		position: static;
+		transform: rotate(180deg);
+	}
+
+	.nd-model__desc {
+		display: none;
+	}
+}

@@ -4,6 +4,9 @@ document.addEventListener("DOMContentLoaded", function () {
 	const btnDismiss = document.getElementById("cucinaPopupDismiss");
 	const HIDE_DURATION = 12 * 60 * 60 * 1000; // 12 часов в мс
 
+	// На страницах Cucina попапа «Мы являемся официальным представителем Cucina» нет
+	if (!popup) return;
+
 	function shouldShow() {
 		const lastClosed = localStorage.getItem("cucinaPopupLastClosed");
 		if (!lastClosed) return true;
