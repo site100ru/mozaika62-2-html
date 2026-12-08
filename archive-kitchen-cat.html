@@ -19,447 +19,342 @@
 			href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap"
 		/>
 		<link rel="stylesheet" href="css/quiz.css" />
-		<link rel="stylesheet" href="css/bootstrap.css" />
+		<link rel="stylesheet" href="css/bootstrap.min.css" />
 		<link rel="stylesheet" href="css/theme.css" />
-		<link rel="stylesheet" href="css/home.css" />
-		<link rel="stylesheet" href="css/cucina.css" />
 	</head>
 	<body>
-		<div class="nd">
-			<section class="nd-hero nd-hero--page position-relative">
-				<header class="nd-header text-white">
-					<div class="nd-px d-none d-xl-flex align-items-center justify-content-between py-2">
-						<div class="d-flex gap-5 small">
-							<span class="d-flex align-items-center gap-2">
-								<img src="img/home/ico-pin-white.svg" width="20" height="22" alt="" />
-								гор. Рязань, ул. Чапаева, 56
-							</span>
-							<span class="d-flex align-items-center gap-2">
-								<img src="img/home/ico-clock-white.svg" width="20" height="22" alt="" />
-								Пн-Сб: с 10:00-19:00 Вс: с 10:00-17:00
-							</span>
-						</div>
-						<a
-							href="#"
-							class="nd-dotted nd-text text-white"
-							data-bs-toggle="modal"
-							data-bs-target="#callbackModal"
-							>Обратный звонок</a
-						>
-					</div>
+		<section class="site-wrap">
+			<div class="jobs-home-section home-bg-models" style="background-image: url(img/cucina/hero.webp)"></div>
 
-					<div class="nd-px d-none d-xl-flex align-items-center justify-content-between gap-4 py-1">
-						<a href="index.html" class="col">
-							<img
-								src="img/home/logo-header.png"
-								class="d-block"
-								width="220"
-								height="69"
-								alt="Кухни Мозаика"
-							/>
+			<header class="nd-header d-none d-xl-block">
+				<nav class="header-nav-top navbar navbar-expand-xl d-none d-xl-block py-0">
+					<div class="container-fluid nd-px">
+						<div class="collapse navbar-collapse">
+							<ul class="navbar-nav align-items-center header-top-bar-nav w-100 py-2">
+								<li class="nav-item">
+									<a class="nav-link">
+										<div class="d-flex align-items-center gap-2">
+											<img src="img/home/ico-pin-white.svg" alt="" class="mobile-ico" />
+											<span class="address-footer">гор. Рязань, ул. Чапаева, 56</span>
+										</div>
+									</a>
+								</li>
+								<li class="nav-item">
+									<a class="nav-link">
+										<div class="d-flex align-items-center gap-2">
+											<img src="img/home/ico-clock-white.svg" alt="" class="mobile-ico" />
+											<span class="time-footer">Пн-Сб: с 10:00-19:00 Вс: с 10:00-17:00</span>
+										</div>
+									</a>
+								</li>
+								<li class="nav-item ms-auto">
+									<a href="#" class="nav-link top-bar-callback" data-bs-toggle="modal" data-bs-target="#callbackModal">
+										<span>Обратный звонок</span>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</nav>
+
+				<nav class="header-nav-bottom navbar navbar-expand-xl py-0">
+					<div class="container-fluid nd-px">
+						<a class="navbar-brand" href="index.html">
+							<img src="img/home/logo-header.png" class="custom-logo d-block h-auto" width="220" height="69" alt="Логотип в шапке" decoding="async" />
 						</a>
 
-						<nav class="d-flex align-items-center gap-3 gap-xxl-4">
-							<a
-								href="cucina.html"
-								class="nd-header__link nd-fade fw-medium text-uppercase text-nowrap px-2 py-1 text-white"
-								>Мир Cucina</a
-							>
-							<a href="archive-kitchen-cat.html" class="nd-header__link nd-fade fw-medium text-uppercase text-nowrap text-white is-active"
-								>Каталог</a
-							>
-							<a href="#" class="nd-header__link nd-fade fw-medium text-uppercase text-nowrap text-white"
-								>Наши работы</a
-							>
-							<a href="#" class="nd-header__link nd-fade fw-medium text-uppercase text-nowrap text-white"
-								>Распродажа</a
-							>
-							<a href="#" class="nd-header__link nd-fade fw-medium text-uppercase text-nowrap text-white"
-								>Акции</a
-							>
-							<a href="#" class="nd-header__link nd-fade fw-medium text-uppercase text-nowrap text-white"
-								>Контакты</a
-							>
-						</nav>
+						<button class="p-0 border-0 navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#header-dark-nav" aria-controls="header-dark-nav" aria-expanded="false" aria-label="Toggle navigation">
+							<span class="navbar-toggler-icon"></span>
+						</button>
 
-						<div class="col d-flex align-items-center justify-content-end gap-3">
-							<a href="tel:+74912777098" class="nd-header__city fs-5 fw-semibold text-white text-nowrap"
-								>8 (4912) 77-70-98</a
-							>
-							<a href="tel:89511014610" class="fs-5 fw-semibold text-white text-nowrap"
-								>8 (951) 101-46-10</a
-							>
-							<div class="d-flex gap-2">
-								<a
-									href="https://max.ru/u/f9LHodD0cOJ43FcHRXMZDl7Pj6Znjki8fXkN8cmXFNxOU9f0FntW8dTdUis"
-									target="_blank"
-									class="nd-fade"
-									><img src="img/home/max.png" class="d-block" width="40" height="40" alt="Max"
-								/></a>
-								<a href="https://t.me/+79511014610" target="_blank" class="nd-fade"
-									><img src="img/home/tg.png" class="d-block" width="40" height="40" alt="Telegram"
-								/></a>
+						<div class="collapse navbar-collapse" id="header-dark-nav">
+							<ul id="menu-main-menu" class="navbar-nav align-items-xl-center mx-auto mb-2 mb-xl-0">
+								<li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+								<li class="nav-item"><a class="nav-link" href="cucina.html">Мир Cucina</a></li>
+								<li class="nav-item dropdown">
+									<a class="nav-link dropdown-toggle active" href="#" id="header-dark-nav-catalog" role="button" data-bs-toggle="dropdown" aria-expanded="false">Каталог</a>
+									<ul class="dropdown-menu" aria-labelledby="header-dark-nav-catalog">
+										<li><a class="dropdown-item active" href="archive-kitchen-cat.html">Кухни</a></li>
+										<li><a class="dropdown-item" href="archive-closet.html">Шкафы</a></li>
+									</ul>
+								</li>
+								<li class="nav-item"><a class="nav-link" href="archive-portfolio.html">Наши работы</a></li>
+								<li class="nav-item"><a class="nav-link" href="archive-sale.html">Распродажа</a></li>
+								<li class="nav-item"><a class="nav-link" href="archive-action.html">Акции</a></li>
+								<li class="nav-item"><a class="nav-link" href="#">Контакты</a></li>
+							</ul>
+							<div class="header-contacts d-none d-xl-flex align-items-center gap-3 flex-shrink-0">
+								<a class="top-menu-tel top-menu-tel-city" href="tel:+74912777098">8 (4912) 77-70-98</a>
+								<a class="top-menu-tel" href="tel:89511014610">8 (951) 101-46-10</a>
+								<div class="d-flex align-items-center top-bar-socials gap-2 flex-shrink-0">
+									<a class="ico-button flex-shrink-0" href="https://max.ru/u/f9LHodD0cOJ43FcHRXMZDl7Pj6Znjki8fXkN8cmXFNxOU9f0FntW8dTdUis" target="_blank">
+										<img src="img/home/max.png" class="d-block flex-shrink-0" width="40" height="40" alt="Max" />
+									</a>
+									<a class="ico-button flex-shrink-0" href="https://t.me/+79511014610" target="_blank">
+										<img src="img/home/tg.png" class="d-block flex-shrink-0" width="40" height="40" alt="Telegram" />
+									</a>
+								</div>
 							</div>
 						</div>
+
 					</div>
+				</nav>
 
-					<div class="nd-header__bar d-xl-none bg-white text-body">
-						<div class="container-xxl d-flex align-items-center justify-content-between gap-2 py-2">
-							<a href="index.html" class="flex-shrink-0">
-								<img
-									src="img/home/logo-green.png"
-									class="d-block"
-									width="160"
-									height="49"
-									alt="Кухни Мозаика"
-								/>
-							</a>
+			</header>
 
-							<button
-								type="button"
-								class="flex-shrink-0 collapsed"
-								data-bs-toggle="collapse"
-								data-bs-target="#nd-drawer"
-								aria-controls="nd-drawer"
-								aria-expanded="false"
-								aria-label="Меню"
-							>
-								<img src="img/home/ico-burger.svg" width="35" height="24" alt="" />
-							</button>
-						</div>
+			<header id="sliding-header" class="shadow">
+				<nav class="header-nav-bottom navbar navbar-expand-xl navbar-light py-2 py-xl-1">
+					<div class="container">
+						<a class="navbar-brand" href="index.html">
+							<img src="img/home/logo-green.png" class="custom-logo d-block h-auto" width="160" height="49" alt="Логотип в шапке" decoding="async" />
+						</a>
 
-						<div
-							class="nd-drawer collapse position-absolute top-100 start-0 end-0 bg-white shadow"
-							id="nd-drawer"
-						>
-							<div class="container-xxl d-flex flex-column gap-3 pt-2 pb-4">
-								<nav class="d-flex flex-column gap-3 nd-text-sm fw-medium text-uppercase">
-									<a href="cucina.html" class="text-body">Мир Cucina</a>
+						<button class="p-0 border-0 navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#header-sliding-nav" aria-controls="header-sliding-nav" aria-expanded="false" aria-label="Toggle navigation">
+							<span class="navbar-toggler-icon"></span>
+						</button>
 
-									<div>
-										<button
-											type="button"
-											class="nd-drawer__toggle collapsed d-flex align-items-center gap-2 fw-medium text-uppercase text-success"
-											data-bs-toggle="collapse"
-											data-bs-target="#nd-drawer-36"
-											aria-expanded="false"
-										>
-											Каталог
-										</button>
-										<div class="collapse" id="nd-drawer-36">
-											<div class="nd-drawer__sub d-flex flex-column gap-2 pt-2 ps-3">
-												<a href="archive-kitchen-cat.html" class="text-success">Кухни</a>
-												<a href="#" class="text-body-secondary">Шкафы</a>
-											</div>
-										</div>
-									</div>
-									<a href="#" class="text-body">Наши работы</a>
-									<a href="#" class="text-body">Распродажа</a>
-									<a href="#" class="text-body">Акции</a>
-									<a href="#" class="text-body">Контакты</a>
-								</nav>
+						<div class="collapse navbar-collapse" id="header-sliding-nav">
+							<ul id="menu-main-menu-1" class="navbar-nav align-items-xl-center mx-auto mb-2 mb-xl-0">
+								<li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+								<li class="nav-item"><a class="nav-link" href="cucina.html">Мир Cucina</a></li>
+								<li class="nav-item dropdown">
+									<a class="nav-link dropdown-toggle active" href="#" id="header-sliding-nav-catalog" role="button" data-bs-toggle="dropdown" aria-expanded="false">Каталог</a>
+									<ul class="dropdown-menu" aria-labelledby="header-sliding-nav-catalog">
+										<li><a class="dropdown-item active" href="archive-kitchen-cat.html">Кухни</a></li>
+										<li><a class="dropdown-item" href="archive-closet.html">Шкафы</a></li>
+									</ul>
+								</li>
+								<li class="nav-item"><a class="nav-link" href="archive-portfolio.html">Наши работы</a></li>
+								<li class="nav-item"><a class="nav-link" href="archive-sale.html">Распродажа</a></li>
+								<li class="nav-item"><a class="nav-link" href="archive-action.html">Акции</a></li>
+								<li class="nav-item"><a class="nav-link" href="#">Контакты</a></li>
 
-								<div class="d-flex flex-column gap-2 nd-text-xs text-body-secondary">
-									<span class="d-flex align-items-center gap-2">
-										<img src="img/home/ico-pin.svg" width="16" height="18" alt="" />
+								<li class="nav-item d-flex flex-column gap-2 d-xl-none">
+									<div class="mobile-bar-time d-flex align-items-center gap-2">
+										<img src="img/home/ico-pin.svg" class="mobile-menu-ico" alt="" />
 										г. Рязань, ул. Чапаева, 56
-									</span>
-									<a href="tel:+74912777098" class="nd-text-sm fw-medium text-body"
-										>8 (4912) 77-70-98</a
-									>
-									<a href="tel:89511014610" class="nd-text-sm fw-medium text-body"
-										>8 (951) 101-46-10</a
-									>
-									<span class="d-flex align-items-center gap-2">
-										<img src="img/home/ico-calendar.svg" width="16" height="18" alt="" />
+									</div>
+									<a class="nav-link top-menu-tel" href="tel:+74912777098">8 (4912) 77-70-98</a>
+									<a class="nav-link top-menu-tel" href="tel:89511014610">8 (951) 101-46-10</a>
+									<div class="mobile-bar-time d-flex align-items-center gap-2">
+										<img src="img/home/ico-calendar.svg" class="mobile-menu-ico" alt="" />
 										Пн-Сб: с 10:00-19:00, Вс: с 10:00-17:00
-									</span>
-								</div>
-
-								<div class="d-flex gap-3">
-									<a
-										href="https://wa.me/79511014610?web=1&app_absent=1"
-										target="_blank"
-										class="nd-fade"
-										><img
-											src="img/home/wa.png"
-											class="d-block"
-											width="40"
-											height="40"
-											alt="WhatsApp"
-									/></a>
-									<a href="https://t.me/+79511014610" target="_blank" class="nd-fade"
-										><img
-											src="img/home/tg.png"
-											class="d-block"
-											width="40"
-											height="40"
-											alt="Telegram"
-									/></a>
-									<a
-										href="https://max.ru/u/f9LHodD0cOJ43FcHRXMZDl7Pj6Znjki8fXkN8cmXFNxOU9f0FntW8dTdUis"
-										target="_blank"
-										class="nd-fade"
-										><img src="img/home/max.png" class="d-block" width="40" height="40" alt="Max"
-									/></a>
-								</div>
-
-								<a
-									href="#"
-									class="btn nd-btn w-100"
-									data-bs-toggle="modal"
-									data-bs-target="#callbackModal"
-									>Вызвать замерщика</a
-								>
-							</div>
-						</div>
-					</div>
-				</header>
-
-				<div class="nd-hero__body position-relative d-flex flex-column align-items-center text-white">
-					<div class="position-absolute top-0 bottom-0 start-0 end-0 z-0">
-						<div
-							class="nd-hero__slide nd-cover position-absolute top-0 bottom-0 start-0 end-0 is-active"
-							data-title="Аккорд"
-							style="background-image: url(img/cucina/hero.webp)"
-						></div>
-					</div>
-
-					<div
-						class="nd-hero__content position-relative d-flex flex-column align-items-center px-3 text-center"
-					>
-						<h1 class="nd-title nd-hero__title">Каталог<span class="d-lg-none"> моделей</span></h1>
-					</div>
-
-					<div
-						class="nd-px position-relative d-none flex-column align-items-center gap-5 w-100 mt-auto"
-					>
-						<div class="d-flex align-items-end justify-content-between w-100">
-							<button type="button" class="nd-hero__arrow--prev nd-fade" aria-label="Предыдущий слайд">
-								<img src="img/home/ico-slider-prev.svg" width="50" height="50" alt="" />
-							</button>
-
-							<div class="d-flex flex-column align-items-center gap-2">
-								<span class="nd-hero__caption small fw-medium text-uppercase text-white-50">Аккорд</span>
-								<span class="nd-hero__dots d-flex"></span>
-							</div>
-
-							<button type="button" class="nd-hero__arrow--next nd-fade" aria-label="Следующий слайд">
-								<img src="img/home/ico-slider-next.svg" width="50" height="50" alt="" />
-							</button>
-						</div>
-					</div>
-				</div>
-			</section>
-
-			<section class="nd-pt-lg nd-pt-mob-md nd-pb-lg">
-				<div class="nd-models__wrap">
-					<h2 class="nd-title mb-3 mb-lg-4">Воплотим в жизнь вашу мебельную идею</h2>
-					<div class="row g-4">
-						<div class="col-lg-3">
-							<a href="#" class="nd-model d-block position-relative overflow-hidden">
-								<img src="img/cucina/model-feel-glam.webp" class="nd-model__img position-absolute top-0 start-0 w-100 h-100 object-fit-cover" alt="Кухни Cucina Feel glam" loading="lazy" />
-								<span class="nd-model__panel d-flex overflow-hidden">
-									<span class="nd-model__title">
-										<span class="nd-model__name text-uppercase fw-medium">Feel glam</span>
-										<span class="nd-model__style fw-medium">Эклектика</span>
-									</span>
-									<span class="nd-model__desc">Коллекция FEEL GLAM обладает уникальной душой, которую можно почувствовать, прикоснувшись к каждому ее элементу и проникнув в самую ее суть.<br />Образ, созданный изысканным очарованием, раскрывает свой характер при помощи особой геометрии.<br />Главная гламурная особенность этой коллекции скрыта не в цветах или материалах, не в металле или стекле, а в тонко продуманных линиях, формах и геометрии пространства.<br />Все гениальное просто: никакого смешения стилей, никакого излишества в дизайне, никаких сложных изваяний. Чувственные формы, текстуры которых раскрываются игрой света и тени.</span>
-								</span>
-							</a>
-						</div>
-						<div class="col-lg-3">
-							<a href="#" class="nd-model d-block position-relative overflow-hidden">
-								<img src="img/cucina/model-contempo.webp" class="nd-model__img position-absolute top-0 start-0 w-100 h-100 object-fit-cover" alt="Кухни Cucina Contempo" loading="lazy" />
-								<span class="nd-model__panel d-flex overflow-hidden">
-									<span class="nd-model__title">
-										<span class="nd-model__name text-uppercase fw-medium">Contempo</span>
-										<span class="nd-model__style fw-medium">Современный</span>
-									</span>
-									<span class="nd-model__desc">CONTEMPO – это исключительная коллекция материалов преимущественно австрийского происхождения EGGER, сочетающая в себе комбинации разных поверхностей в ультрамодных цветах. Сочетание цветов, форм и поверхностей, которые не пытаются выделиться, а вместе образуют единое гармоничное целое.<br />С точки зрения цвета все новые декоры являются мягкими игроками, создающими общую атмосферу комнаты, а не акцентирующими внимание. В рамках этой переосмысленной структуры различные виды материалов можно комбинировать и использовать вне времени и трендов.<br />Харизматичный, вневременной и функциональный - CONTEMPO.</span>
-								</span>
-							</a>
-						</div>
-						<div class="col-lg-3">
-							<a href="#" class="nd-model d-block position-relative overflow-hidden">
-								<img src="img/cucina/model-neoclassic.webp" class="nd-model__img position-absolute top-0 start-0 w-100 h-100 object-fit-cover" alt="Кухни Cucina Neoclassic" loading="lazy" />
-								<span class="nd-model__panel d-flex overflow-hidden">
-									<span class="nd-model__title">
-										<span class="nd-model__name text-uppercase fw-medium">Neoclassic</span>
-										<span class="nd-model__style fw-medium">Неоклассика</span>
-									</span>
-									<span class="nd-model__desc">Классические кухни в современном исполнении имеют особое звучание в интерьере – это симфония нежности и уюта. Когда классическая эстетика встречается с современной функциональностью, воплощается в жизнь коллекция кухонь NEOCLASSIC.<br />В наших проектах создается особая атмосфера роскоши, благодаря тонкой отделке рельефов фасадов и изысканным декоративным элементам.<br />Истинная неоклассика, вдохновленная величием прошлого, но обогащённая современными технологиями – пример изысканности и безупречного вкуса. Этот стиль подходит для тех, кто ценит прекрасное и стремится к совершенству.</span>
-								</span>
-							</a>
-						</div>
-						<div class="col-lg-3">
-							<a href="#" class="nd-model d-block position-relative overflow-hidden">
-								<img src="img/cucina/model-wood-inspiration.webp" class="nd-model__img position-absolute top-0 start-0 w-100 h-100 object-fit-cover" alt="Кухни Cucina Wood Inspiration" loading="lazy" />
-								<span class="nd-model__panel d-flex overflow-hidden">
-									<span class="nd-model__title">
-										<span class="nd-model__name text-uppercase fw-medium">Wood Inspiration</span>
-										<span class="nd-model__style fw-medium">Модерн</span>
-									</span>
-									<span class="nd-model__desc">Новая коллекция фасадов из шпона рождена самой природой — её текстурой, теплотой, вневременной красотой.<br />Мы создавали её для тех, кто чувствует и ценит подлинность. Для тех, чьё сердце бьётся чаще от прикосновения к живому дереву, а взгляд ищет в рисунке волокон не просто узор, а историю. Сегодня, когда мир перенасыщен цифровыми текстурами, возвращение к природным истокам становится не просто трендом, а осознанной необходимостью.<br />Эта коллекция рождается на стыке глобального запроса на экологичность и личной потребности в тактильной, чувственной глубине.<br />Мы не создаем декор. Мы раскрываем характер, который уже заложен в дереве. Эта коллекция не оставит равнодушным. Она — для вдумчивого созерцания и тихого восхищения.</span>
-								</span>
-							</a>
-						</div>
-					</div>
-				</div>
-			</section>
-
-		</div>
-
-		<div class="nd">
-			<footer class="pt-4 pt-lg-5 pb-3 border-top-0 text-center text-lg-start text-body-secondary">
-				<div class="container-xxl">
-					<div class="row gy-4">
-						<div class="col-lg-3 d-flex flex-column align-items-center align-items-lg-start gap-3">
-							<a href="index.html">
-								<img src="img/home/logo-green.png" width="229" height="70" alt="Кухни Мозаика" />
-							</a>
-							<p class="nd-text-xs">
-								Салон кухонь и корпусной мебели на заказ в Рязани. Индивидуальный подход, собственное
-								производство, гарантия 2 года
-							</p>
-							<div class="d-flex gap-3">
-								<a href="https://wa.me/79511014610?web=1&app_absent=1" target="_blank" class="nd-fade">
-									<img src="img/home/wa.png" width="30" height="30" alt="WhatsApp" />
-								</a>
-								<a
-									href="https://max.ru/u/f9LHodD0cOJ43FcHRXMZDl7Pj6Znjki8fXkN8cmXFNxOU9f0FntW8dTdUis"
-									target="_blank"
-									class="nd-fade"
-								>
-									<img src="img/home/max.png" width="30" height="30" alt="Max" />
-								</a>
-								<a href="https://t.me/+79511014610" target="_blank" class="nd-fade">
-									<img src="img/home/tg.png" width="30" height="30" alt="Telegram" />
-								</a>
-								<a href="#" target="_blank" class="nd-fade">
-									<img src="img/home/insta.png" width="30" height="30" alt="Instagram" />
-								</a>
-								<a href="#" target="_blank" class="nd-fade">
-									<img src="img/home/vk.png" width="30" height="30" alt="ВКонтакте" />
-								</a>
-							</div>
-						</div>
-
-						<div class="col-lg-9 ps-lg-5 d-flex flex-column flex-lg-row justify-content-between gap-3">
-							<div class="d-flex flex-column align-items-center align-items-lg-start gap-2">
-								<button
-									type="button"
-									class="nd-footer__title collapsed d-flex align-items-center gap-2 nd-text fw-medium text-uppercase text-body"
-									data-bs-toggle="collapse"
-									data-bs-target="#nd-footer-41"
-									aria-expanded="false"
-								>
-									Каталог
-								</button>
-								<div class="collapse d-lg-block" id="nd-footer-41">
-									<div class="d-flex flex-column align-items-center align-items-lg-start gap-2 small">
-										<a href="archive-kitchen-cat.html">Кухни на заказ</a>
-										<a href="#">Шкафы купе</a>
-										<a href="#">Гардеробные</a>
-										<a href="#">Прихожие</a>
-										<a href="#">Гостинные</a>
-										<a href="#">Детские</a>
 									</div>
-								</div>
-							</div>
-							<div class="d-flex flex-column align-items-center align-items-lg-start gap-2">
-								<button
-									type="button"
-									class="nd-footer__title collapsed d-flex align-items-center gap-2 nd-text fw-medium text-uppercase text-body"
-									data-bs-toggle="collapse"
-									data-bs-target="#nd-footer-48"
-									aria-expanded="false"
-								>
-									Услуги
-								</button>
-								<div class="collapse d-lg-block" id="nd-footer-48">
-									<div class="d-flex flex-column align-items-center align-items-lg-start gap-2 small">
-										<a href="#">Замер бесплатно</a>
-										<a href="#">Дизайн-проект</a>
-										<a href="#">Доставка и сборка</a>
-										<a href="#">Рассрочка 0%</a>
-									</div>
-								</div>
-							</div>
-							<div class="d-flex flex-column align-items-center align-items-lg-start gap-2">
-								<button
-									type="button"
-									class="nd-footer__title collapsed d-flex align-items-center gap-2 nd-text fw-medium text-uppercase text-body"
-									data-bs-toggle="collapse"
-									data-bs-target="#nd-footer-53"
-									aria-expanded="false"
-								>
-									Компания
-								</button>
-								<div class="collapse d-lg-block" id="nd-footer-53">
-									<div class="d-flex flex-column align-items-center align-items-lg-start gap-2 small">
-										<a href="#">О нас</a>
-										<a href="#">Наши работы</a>
-										<a href="https://yandex.ru/profile/89191942001" target="_blank">Отзывы</a>
-										<a href="#">Распродажа</a>
-										<a href="#">Акции</a>
-										<a href="#">Контакты</a>
-									</div>
-								</div>
-							</div>
+								</li>
 
-							<div class="d-flex flex-column align-items-center align-items-lg-start gap-2">
-								<div class="nd-text fw-medium text-uppercase text-body">Контакты</div>
-								<div class="d-flex flex-column gap-2 small">
-									<a href="tel:89511014610" class="d-flex gap-2 fs-6 fw-semibold">
-										<img src="img/home/ico-phone.svg" width="20" height="22" alt="" />8 (951)
-										101-46-10
+								<li class="nav-item d-flex d-xl-none gap-3">
+									<a class="ico-button" href="https://wa.me/79511014610?web=1&app_absent=1" target="_blank">
+										<img src="img/home/wa.png" class="d-block" width="40" height="40" alt="WhatsApp" />
 									</a>
-									<a href="mailto:mozaika62@bk.ru" class="d-flex gap-2">
-										<img src="img/home/ico-mail.svg" width="20" height="22" alt="" />mozaika62@bk.ru
+									<a class="ico-button" href="https://t.me/+79511014610" target="_blank">
+										<img src="img/home/tg.png" class="d-block" width="40" height="40" alt="Telegram" />
 									</a>
-									<span class="d-flex gap-2 text-start">
-										<img src="img/home/ico-calendar.svg" width="20" height="22" alt="" />Пн-Сб: с
-										10:00-19:00<br />Вс: с 10:00-17:00
-									</span>
-									<span class="d-flex gap-2">
-										<img src="img/home/ico-pin.svg" width="20" height="22" alt="" />г. Рязань, ул.
-										Чапаева, 56
-									</span>
-									<a
-										href="https://yandex.ru/maps/?text=Рязань, ул. Чапаева, 56"
-										target="_blank"
-										class="align-self-center align-self-lg-end text-success text-decoration-underline"
-										>показать на карте</a
-									>
+									<a class="ico-button" href="https://max.ru/u/f9LHodD0cOJ43FcHRXMZDl7Pj6Znjki8fXkN8cmXFNxOU9f0FntW8dTdUis" target="_blank">
+										<img src="img/home/max.png" class="d-block" width="40" height="40" alt="Max" />
+									</a>
+								</li>
+
+								<li class="nav-item d-xl-none">
+									<a class="btn btn-lg btn-corporate-color-1 w-100" href="#" data-bs-toggle="modal" data-bs-target="#callbackModal">Вызвать замерщика</a>
+								</li>
+							</ul>
+							<div class="header-contacts d-none d-xl-flex align-items-center gap-3 flex-shrink-0">
+								<a class="top-menu-tel top-menu-tel-city" href="tel:+74912777098">8 (4912) 77-70-98</a>
+								<a class="top-menu-tel" href="tel:89511014610">8 (951) 101-46-10</a>
+								<div class="d-flex align-items-center top-bar-socials gap-2 flex-shrink-0">
+									<a class="ico-button flex-shrink-0" href="https://max.ru/u/f9LHodD0cOJ43FcHRXMZDl7Pj6Znjki8fXkN8cmXFNxOU9f0FntW8dTdUis" target="_blank">
+										<img src="img/home/max.png" class="d-block flex-shrink-0" width="40" height="40" alt="Max" />
+									</a>
+									<a class="ico-button flex-shrink-0" href="https://t.me/+79511014610" target="_blank">
+										<img src="img/home/tg.png" class="d-block flex-shrink-0" width="40" height="40" alt="Telegram" />
+									</a>
 								</div>
 							</div>
 						</div>
-					</div>
 
-					<div class="d-flex flex-column gap-3 mt-4 pt-3 border-top small">
-						<div
-							class="nd-footer__legal d-flex flex-column flex-lg-row align-items-center justify-content-between gap-3"
-						>
-							<span>© 2024–2026 Салон мебели «Мозаика». Все права защищены</span>
-							<a href="#">Политика конфиденциальности</a>
-							<a href="#">Пользовательское соглашение</a>
-							<a href="#">Публичная оферта</a>
+					</div>
+				</nav>
+			</header>
+
+			<div class="container">
+				<div class="row align-items-center home-section-height min-home-section-height">
+					<div class="col text-center">
+						<h1 class="home-title">Каталог<span class="d-lg-none"> моделей</span></h1>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="archive-product-section cucina-model-section">
+			<div class="container-fluid">
+				<div class="row mb-3 mb-lg-4">
+					<div class="col text-center">
+						<h2>Воплотим в жизнь вашу мебельную идею</h2>
+					</div>
+				</div>
+				<div class="row g-4">
+					<div class="col-lg-3">
+						<div class="approximation project-container-2 model-card">
+							<a href="archive-kitchen.html">
+								<img src="img/cucina/model-feel-glam.webp" class="img-fluid" alt="Кухни Cucina Feel glam" loading="lazy" />
+								<div class="card-wrapper project-container-2-footer">
+									<h3 class="model-card-title d-flex align-items-baseline text-nowrap m-0 fw-normal"><span class="model-card-name fw-medium text-uppercase">Feel glam</span><span class="model-card-style fw-medium">Эклектика</span></h3>
+									<p class="model-card-desc">Коллекция FEEL GLAM обладает уникальной душой, которую можно почувствовать, прикоснувшись к каждому ее элементу и проникнув в самую ее суть.<br />Образ, созданный изысканным очарованием, раскрывает свой характер при помощи особой геометрии.<br />Главная гламурная особенность этой коллекции скрыта не в цветах или материалах, не в металле или стекле, а в тонко продуманных линиях, формах и геометрии пространства.<br />Все гениальное просто: никакого смешения стилей, никакого излишества в дизайне, никаких сложных изваяний. Чувственные формы, текстуры которых раскрываются игрой света и тени.</p>
+								</div>
+							</a>
 						</div>
-						<div class="d-flex flex-column flex-lg-row align-items-center justify-content-between gap-3">
-							<span
-								>ИП Новичков Владимир Антонович <br class="d-lg-none" />ИНН 62300993201 ОГРН
-								324620000044796</span
-							>
-							<span
-								>Создание, продвижение и поддержка:
-								<a href="#" target="_blank" class="text-decoration-underline">site100.ru</a></span
-							>
+					</div>
+					<div class="col-lg-3">
+						<div class="approximation project-container-2 model-card">
+							<a href="archive-kitchen.html">
+								<img src="img/cucina/model-contempo.webp" class="img-fluid" alt="Кухни Cucina Contempo" loading="lazy" />
+								<div class="card-wrapper project-container-2-footer">
+									<h3 class="model-card-title d-flex align-items-baseline text-nowrap m-0 fw-normal"><span class="model-card-name fw-medium text-uppercase">Contempo</span><span class="model-card-style fw-medium">Современный</span></h3>
+									<p class="model-card-desc">CONTEMPO – это исключительная коллекция материалов преимущественно австрийского происхождения EGGER, сочетающая в себе комбинации разных поверхностей в ультрамодных цветах. Сочетание цветов, форм и поверхностей, которые не пытаются выделиться, а вместе образуют единое гармоничное целое.<br />С точки зрения цвета все новые декоры являются мягкими игроками, создающими общую атмосферу комнаты, а не акцентирующими внимание. В рамках этой переосмысленной структуры различные виды материалов можно комбинировать и использовать вне времени и трендов.<br />Харизматичный, вневременной и функциональный - CONTEMPO.</p>
+								</div>
+							</a>
+						</div>
+					</div>
+					<div class="col-lg-3">
+						<div class="approximation project-container-2 model-card">
+							<a href="archive-kitchen.html">
+								<img src="img/cucina/model-neoclassic.webp" class="img-fluid" alt="Кухни Cucina Neoclassic" loading="lazy" />
+								<div class="card-wrapper project-container-2-footer">
+									<h3 class="model-card-title d-flex align-items-baseline text-nowrap m-0 fw-normal"><span class="model-card-name fw-medium text-uppercase">Neoclassic</span><span class="model-card-style fw-medium">Неоклассика</span></h3>
+									<p class="model-card-desc">Классические кухни в современном исполнении имеют особое звучание в интерьере – это симфония нежности и уюта. Когда классическая эстетика встречается с современной функциональностью, воплощается в жизнь коллекция кухонь NEOCLASSIC.<br />В наших проектах создается особая атмосфера роскоши, благодаря тонкой отделке рельефов фасадов и изысканным декоративным элементам.<br />Истинная неоклассика, вдохновленная величием прошлого, но обогащённая современными технологиями – пример изысканности и безупречного вкуса. Этот стиль подходит для тех, кто ценит прекрасное и стремится к совершенству.</p>
+								</div>
+							</a>
+						</div>
+					</div>
+					<div class="col-lg-3">
+						<div class="approximation project-container-2 model-card">
+							<a href="archive-kitchen.html">
+								<img src="img/cucina/model-wood-inspiration.webp" class="img-fluid" alt="Кухни Cucina Wood Inspiration" loading="lazy" />
+								<div class="card-wrapper project-container-2-footer">
+									<h3 class="model-card-title d-flex align-items-baseline text-nowrap m-0 fw-normal"><span class="model-card-name fw-medium text-uppercase">Wood Inspiration</span><span class="model-card-style fw-medium">Модерн</span></h3>
+									<p class="model-card-desc">Новая коллекция фасадов из шпона рождена самой природой — её текстурой, теплотой, вневременной красотой.<br />Мы создавали её для тех, кто чувствует и ценит подлинность. Для тех, чьё сердце бьётся чаще от прикосновения к живому дереву, а взгляд ищет в рисунке волокон не просто узор, а историю. Сегодня, когда мир перенасыщен цифровыми текстурами, возвращение к природным истокам становится не просто трендом, а осознанной необходимостью.<br />Эта коллекция рождается на стыке глобального запроса на экологичность и личной потребности в тактильной, чувственной глубине.<br />Мы не создаем декор. Мы раскрываем характер, который уже заложен в дереве. Эта коллекция не оставит равнодушным. Она — для вдумчивого созерцания и тихого восхищения.</p>
+								</div>
+							</a>
 						</div>
 					</div>
 				</div>
-			</footer>
-		</div>
+			</div>
+		</section>
+
+
+		<footer id="footer">
+			<div class="container">
+				<div class="row footer align-items-start justify-content-lg-between">
+					<div class="col-12 col-lg-auto d-flex flex-column footer-start">
+						<a href="index.html">
+							<img src="img/home/logo-green.png" alt="Логотип в футере" width="229" height="70" loading="lazy" decoding="async" />
+						</a>
+						<p class="string-ryazan-footer mt-2 mb-1">
+							Салон кухонь и корпусной мебели на заказ в Рязани. Индивидуальный подход, собственное
+							производство, гарантия 2 года
+						</p>
+						<div class="d-flex justify-content-center justify-content-lg-start align-items-center footer-socials">
+							<a href="https://wa.me/79511014610?web=1&app_absent=1" target="_blank" class="social-links">
+								<img class="d-block" src="img/home/wa.png" alt="WhatsApp" width="30" height="30" loading="lazy" />
+							</a>
+							<a href="https://max.ru/u/f9LHodD0cOJ43FcHRXMZDl7Pj6Znjki8fXkN8cmXFNxOU9f0FntW8dTdUis" target="_blank" class="social-links">
+								<img class="d-block" src="img/home/max.png" alt="Max" width="30" height="30" loading="lazy" />
+							</a>
+							<a href="https://t.me/+79511014610" target="_blank" class="social-links">
+								<img class="d-block" src="img/home/tg.png" alt="Telegram" width="30" height="30" loading="lazy" />
+							</a>
+							<a href="#" target="_blank" class="social-links">
+								<img class="d-block" src="img/home/insta.png" alt="Instagram" width="30" height="30" loading="lazy" />
+							</a>
+							<a href="#" target="_blank" class="social-links">
+								<img class="d-block" src="img/home/vk.png" alt="ВКонтакте" width="30" height="30" loading="lazy" />
+							</a>
+						</div>
+					</div>
+					<div class="col-12 col-lg-auto">
+						<button type="button" class="btn-reset footer-menu-title collapsed" data-bs-toggle="collapse" data-bs-target="#footer-menu-left" aria-expanded="false">
+							Каталог
+						</button>
+						<div class="menu-left-footer-menu-container collapse d-lg-block" id="footer-menu-left">
+							<ul id="menu-left-footer-menu" class="menu">
+								<li class="menu-item"><a href="archive-kitchen-cat.html">Кухни на заказ</a></li>
+								<li class="menu-item"><a href="archive-closet.html">Шкафы купе</a></li>
+								<li class="menu-item"><a href="#">Гардеробные</a></li>
+								<li class="menu-item"><a href="#">Прихожие</a></li>
+								<li class="menu-item"><a href="#">Гостинные</a></li>
+								<li class="menu-item"><a href="#">Детские</a></li>
+							</ul>
+						</div>
+					</div>
+					<div class="col-12 col-lg-auto">
+						<button type="button" class="btn-reset footer-menu-title collapsed" data-bs-toggle="collapse" data-bs-target="#footer-menu-center" aria-expanded="false">
+							Услуги
+						</button>
+						<div class="menu-center-footer-menu-container collapse d-lg-block" id="footer-menu-center">
+							<ul id="menu-center-footer-menu" class="menu">
+								<li class="menu-item"><a href="#">Замер бесплатно</a></li>
+								<li class="menu-item"><a href="#">Дизайн-проект</a></li>
+								<li class="menu-item"><a href="#">Доставка и сборка</a></li>
+								<li class="menu-item"><a href="#">Рассрочка 0%</a></li>
+							</ul>
+						</div>
+					</div>
+					<div class="col-12 col-lg-auto">
+						<button type="button" class="btn-reset footer-menu-title collapsed" data-bs-toggle="collapse" data-bs-target="#footer-menu-right" aria-expanded="false">
+							Компания
+						</button>
+						<div class="menu-right-footer-menu-container collapse d-lg-block" id="footer-menu-right">
+							<ul id="menu-right-footer-menu" class="menu">
+								<li class="menu-item"><a href="#">О нас</a></li>
+								<li class="menu-item"><a href="archive-portfolio.html">Наши работы</a></li>
+								<li class="menu-item"><a href="https://yandex.ru/profile/89191942001" target="_blank">Отзывы</a></li>
+								<li class="menu-item"><a href="archive-sale.html">Распродажа</a></li>
+								<li class="menu-item"><a href="archive-action.html">Акции</a></li>
+								<li class="menu-item"><a href="#">Контакты</a></li>
+							</ul>
+						</div>
+					</div>
+					<div class="col-12 col-lg-auto text-start d-flex flex-column gap-2 footer-end">
+						<p class="footer-menu-title">Контакты</p>
+						<p class="tel-header">
+							<a href="tel:89511014610" class="d-flex align-items-center gap-2">
+								<img src="img/home/ico-phone.svg" alt="" class="flex-shrink-0" width="20" height="22" />
+								8 (951) 101-46-10
+							</a>
+						</p>
+						<p class="chasy m-0">
+							<a href="mailto:mozaika62@bk.ru" class="d-flex align-items-center gap-2">
+								<img src="img/home/ico-mail.svg" alt="" class="flex-shrink-0" width="20" height="22" />
+								mozaika62@bk.ru
+							</a>
+						</p>
+						<p class="chasy m-0 d-flex align-items-start gap-2">
+							<img src="img/home/ico-calendar.svg" alt="" class="flex-shrink-0" width="20" height="22" />
+							<span>Пн-Сб: с 10:00-19:00<br />Вс: с 10:00-17:00</span>
+						</p>
+						<p class="chasy m-0 d-flex align-items-center gap-2">
+							<img src="img/home/ico-pin.svg" alt="" class="flex-shrink-0" width="20" height="22" />
+							г. Рязань, ул. Чапаева, 56
+						</p>
+						<p class="chasy m-0 text-center text-lg-end">
+							<a href="https://yandex.ru/maps/?text=Рязань, ул. Чапаева, 56" target="_blank" class="footer-map-link">показать на карте</a>
+						</p>
+					</div>
+				</div>
+				<div class="row footer-bottom">
+					<div class="col-12 d-flex flex-column flex-lg-row align-items-center justify-content-between">
+						<p class="copyright">© 2024–2026 Салон мебели «Мозаика». Все права защищены</p>
+						<p class="copyright"><a href="#">Политика конфиденциальности</a></p>
+						<p class="copyright"><a href="#">Пользовательское соглашение</a></p>
+						<p class="copyright"><a href="#">Публичная оферта</a></p>
+					</div>
+					<div class="col-12 d-flex flex-column flex-lg-row align-items-center justify-content-between">
+						<p class="copyright">ИП Новичков Владимир Антонович <br class="d-lg-none" />ИНН 62300993201 ОГРН 324620000044796</p>
+						<p class="copyright">Создание, продвижение и поддержка: <a href="https://site100.ru" target="_blank" class="text-decoration-underline">site100.ru</a></p>
+					</div>
+				</div>
+			</div>
+		</footer>
 
 		<div style="display: none" onclick="modalClose()">
 			<div id="background-msg" style="display: none"></div>
@@ -470,11 +365,7 @@
 				onclick="modalClose()"
 				style="position: absolute; z-index: 9999; top: 15px; right: 15px"
 			></button>
-			<div id="message">
-				<br />
-				<b>Warning</b>: Undefined array key "recaptcha" in
-				<b>D:\laragon\www\mozaika62\wp-content\themes\mozaika62\footer-1.php</b> on line <b>530</b><br />
-			</div>
+			<div id="message"></div>
 		</div>
 
 		<div
@@ -829,6 +720,9 @@
 		<script src="js/bootstrap.bundle.min.js"></script>
 		<script src="js/inputmask.min.js"></script>
 		<script src="js/theme.js"></script>
+		<script>
+			initHeader();
+		</script>
 		<script src="js/home.js"></script>
 		<script src="js/quiz.js"></script>
 		<script src="js/main.js"></script>

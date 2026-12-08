@@ -1,11 +1,15 @@
 /**
  * Скрипты страниц Cucina (cucina.html, archive-kitchen-cat.html)
+ * Слайдер первого экрана — Bootstrap Carousel (#cucinaCarousel), отдельного кода не требует.
+ */
+
+/**
  * Видео салона: запуск по кнопке, кнопка прячется во время воспроизведения.
  */
 document.addEventListener("DOMContentLoaded", function () {
-	document.querySelectorAll(".nd-cvideo").forEach(function (box) {
+	document.querySelectorAll(".cucina-video").forEach(function (box) {
 		var video = box.querySelector("video");
-		var play = box.querySelector(".nd-cvideo__play");
+		var play = box.querySelector(".cucina-video-play");
 
 		play.addEventListener("click", function () {
 			video.controls = true;
@@ -27,14 +31,14 @@ document.addEventListener("DOMContentLoaded", function () {
  * со всеми фото этой карусели, начиная с текущего.
  */
 document.addEventListener("DOMContentLoaded", function () {
-	var lightbox = document.getElementById("nd-lightbox");
+	var lightbox = document.getElementById("photoLightbox");
 	if (!lightbox || !window.bootstrap) return;
 
 	var inner = lightbox.querySelector(".carousel-inner");
 	var slider = lightbox.querySelector(".carousel");
 	var indicators = lightbox.querySelector(".carousel-indicators");
 
-	document.querySelectorAll(".nd-cabout__slider").forEach(function (gallery) {
+	document.querySelectorAll(".about-slider").forEach(function (gallery) {
 		var images = gallery.querySelectorAll(".carousel-item img");
 
 		images.forEach(function (img, index) {
@@ -47,13 +51,13 @@ document.addEventListener("DOMContentLoaded", function () {
 					var big = document.createElement("img");
 					big.src = source.src;
 					big.alt = source.alt;
-					big.className = "nd-lightbox__img";
+					big.className = "photo-lightbox-img";
 					item.appendChild(big);
 					inner.appendChild(item);
 
 					var dot = document.createElement("button");
 					dot.type = "button";
-					dot.setAttribute("data-bs-target", "#nd-lightbox-slides");
+					dot.setAttribute("data-bs-target", "#photoLightboxSlides");
 					dot.setAttribute("data-bs-slide-to", i);
 					dot.setAttribute("aria-label", "Фото " + (i + 1));
 					if (i === index) dot.className = "active";
