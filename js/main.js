@@ -102,6 +102,14 @@ function callbackButtonClick() {
 	}
 }
 
+// Закрыть мобильное меню после перехода по якорю 
+document.addEventListener("click", function (e) {
+	var link = e.target.closest('.navbar-collapse a[href^="#"]');
+	if (!link || !window.bootstrap) return;
+	var menu = link.closest(".navbar-collapse.show");
+	if (menu) bootstrap.Collapse.getOrCreateInstance(menu, { toggle: false }).hide();
+});
+
 var telMask = document.getElementsByClassName("telMask");
 var im = new Inputmask("+7 (999) 999-99-99", { showMaskOnHover: false });
 im.mask(telMask);
