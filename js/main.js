@@ -103,7 +103,7 @@ function callbackButtonClick() {
 }
 
 var telMask = document.getElementsByClassName("telMask");
-var im = new Inputmask("+7(999)999-99-99");
+var im = new Inputmask("+7 (999) 999-99-99", { showMaskOnHover: false });
 im.mask(telMask);
 
 document.addEventListener("submit", function (e) {
