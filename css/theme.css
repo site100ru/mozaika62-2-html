@@ -3192,19 +3192,6 @@ footer {
 	}
 }
 
-#quiz.quiz-section-new .nd-quiz-unsure .shadow-wrapper {
-	opacity: 1;
-	background-color: rgba(0, 0, 0, 0.25);
-	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 42'%3E%3Cpath d='M3 11.5C3 6.3 7 2.5 12 2.5s9 3.6 9 8.4c0 4.4-3.3 6.4-6 8.4-1.9 1.4-3 2.8-3 5.2V28' fill='none' stroke='%23fff' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='12' cy='37' r='2' fill='%23fff'/%3E%3C/svg%3E");
-	background-size: 24px 42px;
-}
-
-#quiz.quiz-section-new .nd-quiz-unsure .checkbox:checked~.option_inner .shadow-wrapper {
-	background-color: rgba(0, 0, 0, 0.35);
-	background-image: url(../img/home/ico-check.svg);
-	background-size: 42px;
-}
-
 .cucina-home-section~.nd-quiz #quiz.quiz-section-new input[disabled] {
 	cursor: default;
 	pointer-events: none;
